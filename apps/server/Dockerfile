@@ -1,6 +1,6 @@
 # NOTE: For production, pin to specific digest: FROM node:20-bookworm-slim@sha256:<digest>
 # Run: docker pull node:20-bookworm-slim && docker inspect --format='{{index .RepoDigests 0}}' node:20-bookworm-slim
-FROM node:20-bookworm-slim AS build
+FROM node:26-bookworm-slim AS build
 WORKDIR /app
 
 RUN apt-get update -y \
@@ -23,7 +23,7 @@ CMD ["sh", "-c", "npx prisma db push --schema=prisma/schema --skip-generate && n
 
 # NOTE: For production, pin to specific digest: FROM node:20-bookworm-slim@sha256:<digest>
 # Run: docker pull node:20-bookworm-slim && docker inspect --format='{{index .RepoDigests 0}}' node:20-bookworm-slim
-FROM node:20-bookworm-slim
+FROM node:26-bookworm-slim
 WORKDIR /app
 
 RUN apt-get update -y \
