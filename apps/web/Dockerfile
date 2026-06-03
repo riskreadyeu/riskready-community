@@ -1,6 +1,6 @@
 # NOTE: For production, pin to specific digest: FROM node:20-alpine@sha256:<digest>
 # Run: docker pull node:20-alpine && docker inspect --format='{{index .RepoDigests 0}}' node:20-alpine
-FROM node:20-alpine AS build
+FROM node:26-alpine AS build
 WORKDIR /app
 
 COPY package.json package-lock.json ./
