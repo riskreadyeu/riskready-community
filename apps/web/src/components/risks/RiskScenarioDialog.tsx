@@ -29,7 +29,7 @@ const scenarioSchema = z.object({
   cause: z.string().optional().default(""),
   event: z.string().optional().default(""),
   consequence: z.string().optional().default(""),
-  framework: z.enum(["ISO", "SOC2", "NIS2", "DORA"]).default("ISO"),
+  framework: z.enum(["ISO", "SOC2", "NIS2", "DORA", "SOX"]).default("ISO"),
   likelihood: z.string().optional().default(""),
   impact: z.string().optional().default(""),
   controlIds: z.string().optional().default(""),
@@ -180,6 +180,7 @@ export function RiskScenarioDialog({
                     <SelectItem value="SOC2">SOC 2</SelectItem>
                     <SelectItem value="NIS2">NIS2</SelectItem>
                     <SelectItem value="DORA">DORA</SelectItem>
+                    <SelectItem value="SOX">SOX</SelectItem>
                   </SelectContent>
                 </Select>
               </div>

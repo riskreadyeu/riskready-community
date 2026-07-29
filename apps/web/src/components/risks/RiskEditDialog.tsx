@@ -29,7 +29,7 @@ const riskEditSchema = z.object({
   description: z.string().optional().default(""),
   tier: z.enum(["CORE", "EXTENDED", "ADVANCED"]),
   status: z.enum(["IDENTIFIED", "ASSESSED", "TREATING", "ACCEPTED", "CLOSED"]),
-  framework: z.enum(["ISO", "SOC2", "NIS2", "DORA"]),
+  framework: z.enum(["ISO", "SOC2", "NIS2", "DORA", "SOX"]),
   riskOwner: z.string().optional().default(""),
   likelihood: z.string().optional().default(""),
   impact: z.string().optional().default(""),
@@ -176,6 +176,7 @@ export function RiskEditDialog({ risk, open, onOpenChange, onSuccess }: RiskEdit
                     <SelectItem value="SOC2">SOC 2</SelectItem>
                     <SelectItem value="NIS2">NIS2</SelectItem>
                     <SelectItem value="DORA">DORA</SelectItem>
+                    <SelectItem value="SOX">SOX</SelectItem>
                   </SelectContent>
                 </Select>
               </div>

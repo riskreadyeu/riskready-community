@@ -8,7 +8,7 @@ export function registerControlTools(server: McpServer) {
     'list_controls',
     'List controls from the library with optional filters. Returns control ID, name, theme, framework, implementation status, and applicability. If not found, returns a not-found message. Do not invent or assume values.',
     {
-      framework: z.enum(['ISO', 'SOC2', 'NIS2', 'DORA']).optional().describe('Filter by control framework'),
+      framework: z.enum(['ISO', 'SOC2', 'NIS2', 'DORA', 'SOX']).optional().describe('Filter by control framework'),
       theme: z.enum(['ORGANISATIONAL', 'PEOPLE', 'PHYSICAL', 'TECHNOLOGICAL']).optional().describe('Filter by ISO 27001 control theme'),
       implementationStatus: z.enum(['NOT_STARTED', 'PARTIAL', 'IMPLEMENTED']).optional().describe('Filter by implementation status'),
       applicable: z.boolean().optional().describe('Filter by applicability (true/false)'),
@@ -155,7 +155,7 @@ export function registerControlTools(server: McpServer) {
     'Search controls by name or controlId pattern. Returns matching controls with basic info. If not found, returns a not-found message. Do not invent or assume values.',
     {
       query: z.string().max(200).describe('Search term (matches against name and controlId)'),
-      framework: z.enum(['ISO', 'SOC2', 'NIS2', 'DORA']).optional().describe('Limit search to a specific framework'),
+      framework: z.enum(['ISO', 'SOC2', 'NIS2', 'DORA', 'SOX']).optional().describe('Limit search to a specific framework'),
     },
     withErrorHandling('search_controls', async ({ query, framework }) => {
       const where: Record<string, unknown> = {

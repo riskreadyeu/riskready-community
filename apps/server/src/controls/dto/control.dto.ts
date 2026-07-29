@@ -58,7 +58,7 @@ export class UpdateControlDto {
   @IsOptional()
   @IsString()
   @Matches(/^[0-9]+\.[0-9]+$|^[A-Z]+-[A-Z0-9]+\.[0-9]+$/, {
-    message: 'Control ID must match ISO format (e.g., "5.1", "8.12") or framework format (e.g., "SOC2-PI.1", "DORA-INC.1")',
+    message: 'Control ID must match ISO format (e.g., "5.1", "8.12") or framework format (e.g., "SOC2-PI.1", "DORA-INC.1", "SOX-CM.1")',
   })
   controlId?: string;
 

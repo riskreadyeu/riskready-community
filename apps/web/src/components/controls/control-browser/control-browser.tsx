@@ -151,6 +151,7 @@ export function ControlBrowser({
       SOC2: [],
       NIS2: [],
       DORA: [],
+      SOX: [],
     };
     
     for (const control of filteredControls) {
@@ -306,7 +307,7 @@ export function ControlBrowser({
             <TabsTrigger value="all" className="text-xs px-3">
               All ({controlsByFramework['all']!.length})
             </TabsTrigger>
-            {(['ISO', 'SOC2', 'NIS2', 'DORA'] as const).map(fw => (
+            {(['ISO', 'SOC2', 'NIS2', 'DORA', 'SOX'] as const).map(fw => (
               <TabsTrigger key={fw} value={fw} className="text-xs px-3">
                 <span className={cn(
                   "w-2 h-2 rounded-full mr-1.5",

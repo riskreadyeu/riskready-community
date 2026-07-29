@@ -79,6 +79,7 @@ export const FRAMEWORK_LABELS: Record<ControlFramework, string> = {
   SOC2: 'SOC 2',
   NIS2: 'NIS2',
   DORA: 'DORA',
+  SOX: 'SOX',
 };
 
 export const FRAMEWORK_COLORS: Record<ControlFramework, string> = {
@@ -86,6 +87,7 @@ export const FRAMEWORK_COLORS: Record<ControlFramework, string> = {
   SOC2: 'bg-purple-500',
   NIS2: 'bg-emerald-500',
   DORA: 'bg-orange-500',
+  SOX: 'bg-rose-500',
 };
 
 export const THEME_LABELS: Record<ControlTheme, string> = {

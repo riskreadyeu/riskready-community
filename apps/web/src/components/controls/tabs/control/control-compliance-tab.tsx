@@ -36,6 +36,7 @@ const FRAMEWORK_COLORS: Record<string, string> = {
   SOC2: "bg-violet-500/10 text-violet-600 border-violet-500/20",
   NIS2: "bg-emerald-500/10 text-emerald-600 border-emerald-500/20",
   DORA: "bg-amber-500/10 text-amber-600 border-amber-500/20",
+  SOX: "bg-rose-500/10 text-rose-600 border-rose-500/20",
 };
 
 // =============================================================================

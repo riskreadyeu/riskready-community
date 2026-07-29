@@ -132,6 +132,7 @@ export default function RiskCreatePage() {
                     <SelectItem value="SOC2">SOC2</SelectItem>
                     <SelectItem value="NIS2">NIS2</SelectItem>
                     <SelectItem value="DORA">DORA</SelectItem>
+                    <SelectItem value="SOX">SOX</SelectItem>
                   </SelectContent>
                 </Select>
               </div>

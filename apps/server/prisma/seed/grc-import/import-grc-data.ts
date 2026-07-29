@@ -44,11 +44,11 @@ function toDate(value: string | undefined): Date | null {
 }
 
 // Parse framework string to get primary framework
-function parsePrimaryFramework(frameworks: string | undefined): 'ISO' | 'SOC2' | 'NIS2' | 'DORA' {
+function parsePrimaryFramework(frameworks: string | undefined): 'ISO' | 'SOC2' | 'NIS2' | 'DORA' | 'SOX' {
   if (!frameworks) return 'ISO';
   const first = frameworks.split(';')[0].trim().toUpperCase();
-  if (['ISO', 'SOC2', 'NIS2', 'DORA'].includes(first)) {
-    return first as 'ISO' | 'SOC2' | 'NIS2' | 'DORA';
+  if (['ISO', 'SOC2', 'NIS2', 'DORA', 'SOX'].includes(first)) {
+    return first as 'ISO' | 'SOC2' | 'NIS2' | 'DORA' | 'SOX';
   }
   return 'ISO';
 }

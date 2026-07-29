@@ -28,6 +28,7 @@ const FRAMEWORK_LABELS: Record<string, string> = {
   SOC2: "SOC 2",
   NIS2: "NIS2",
   DORA: "DORA",
+  SOX: "SOX",
 };
 
 const STATUS_CONFIG = {

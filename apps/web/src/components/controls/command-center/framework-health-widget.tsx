@@ -8,7 +8,7 @@ import { cn } from "@/lib/utils";
 import { FRAMEWORK_LABELS, FRAMEWORK_COLORS } from "@/components/controls/control-browser/types";
 
 interface FrameworkHealth {
-  framework: 'ISO' | 'SOC2' | 'NIS2' | 'DORA';
+  framework: 'ISO' | 'SOC2' | 'NIS2' | 'DORA' | 'SOX';
   total: number;
   implemented: number;
   partial: number;

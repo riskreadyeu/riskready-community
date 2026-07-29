@@ -54,6 +54,7 @@ const frameworkLabels: Record<string, string> = {
   SOC2: "SOC 2",
   NIS2: "NIS2",
   DORA: "DORA",
+  SOX: "SOX",
 };
 
 export function ImplementationMatrix() {

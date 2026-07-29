@@ -67,6 +67,7 @@ const FRAMEWORK_COLORS: Record<string, string> = {
   SOC2: "bg-violet-500",
   NIS2: "bg-emerald-500",
   DORA: "bg-amber-500",
+  SOX: "bg-rose-500",
 };
 
 // Calculate effectiveness from layers
