@@ -24,6 +24,7 @@ function mapFramework(framework: string): ControlFramework {
     case 'SOC2': return 'SOC2';
     case 'NIS2': return 'NIS2';
     case 'DORA': return 'DORA';
+    case 'SOX': return 'SOX';
     default: return 'ISO';
   }
 }

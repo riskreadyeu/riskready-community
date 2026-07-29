@@ -21,6 +21,7 @@ function mapFramework(frameworkStr: string): ControlFramework {
   if (f.includes('SOC2')) return 'SOC2';
   if (f.includes('NIS2')) return 'NIS2';
   if (f.includes('DORA')) return 'DORA';
+  if (f.includes('SOX')) return 'SOX';
   return 'ISO'; // Default
 }
 

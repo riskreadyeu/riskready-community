@@ -106,6 +106,7 @@ function parseFramework(framework: string): ControlFramework {
     'SOC2': 'SOC2',
     'NIS2': 'NIS2',
     'DORA': 'DORA',
+    'SOX': 'SOX',
   };
   return frameworkMap[framework] || 'ISO';
 }
