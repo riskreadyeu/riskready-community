@@ -103,7 +103,7 @@ export default function ControlsCommandCenterPage() {
       : 0;
 
     // Map theme data as "framework" entries for the widget
-    const themeToFw: Record<string, 'ISO' | 'SOC2' | 'NIS2' | 'DORA'> = {
+    const themeToFw: Record<string, 'ISO' | 'SOC2' | 'NIS2' | 'DORA' | 'SOX'> = {
       ORGANISATIONAL: 'ISO',
       PEOPLE: 'SOC2',
       PHYSICAL: 'NIS2',

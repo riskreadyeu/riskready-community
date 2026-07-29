@@ -36,7 +36,7 @@ const kriSchema = z.object({
   name: z.string().min(1, "Name is required"),
   description: z.string().optional().default(""),
   tier: z.enum(["CORE", "EXTENDED", "ADVANCED"]).default("CORE"),
-  framework: z.enum(["ISO", "SOC2", "NIS2", "DORA"]).default("ISO"),
+  framework: z.enum(["ISO", "SOC2", "NIS2", "DORA", "SOX"]).default("ISO"),
   frequency: z.enum(["DAILY", "WEEKLY", "MONTHLY", "QUARTERLY", "ANNUAL", "PER_EVENT", "PER_INCIDENT"]).default("MONTHLY"),
   unit: z.string().optional().default(""),
   formula: z.string().optional().default(""),
@@ -210,6 +210,7 @@ export function KRIDialog({
                     <SelectItem value="SOC2">SOC 2</SelectItem>
                     <SelectItem value="NIS2">NIS2</SelectItem>
                     <SelectItem value="DORA">DORA</SelectItem>
+                    <SelectItem value="SOX">SOX</SelectItem>
                   </SelectContent>
                 </Select>
               </div>

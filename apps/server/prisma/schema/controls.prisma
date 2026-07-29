@@ -38,6 +38,7 @@ enum ControlFramework {
   SOC2
   NIS2
   DORA
+  SOX
 }
 
 enum ImplementationStatus {
@@ -274,7 +275,7 @@ model SOAEntry {
 
 model Control {
   id          String       @id @default(cuid())
-  controlId   String // "5.1", "8.12", "SOC2-PI.1", "DORA-INC.1", etc.
+  controlId   String // "5.1", "8.12", "SOC2-PI.1", "DORA-INC.1", "SOX-CM.1", etc.
   theme       ControlTheme
   name        String
   description String?      @db.Text

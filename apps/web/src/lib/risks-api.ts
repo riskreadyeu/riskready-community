@@ -13,7 +13,7 @@ export interface PaginatedResponse<T> {
 
 export type RiskTier = 'CORE' | 'EXTENDED' | 'ADVANCED';
 export type RiskStatus = 'IDENTIFIED' | 'ASSESSED' | 'TREATING' | 'ACCEPTED' | 'CLOSED';
-export type ControlFramework = 'ISO' | 'SOC2' | 'NIS2' | 'DORA';
+export type ControlFramework = 'ISO' | 'SOC2' | 'NIS2' | 'DORA' | 'SOX';
 export type RAGStatus = 'GREEN' | 'AMBER' | 'RED' | 'NOT_MEASURED';
 export type TrendDirection = 'IMPROVING' | 'STABLE' | 'DECLINING' | 'NEW';
 export type CollectionFrequency = 'DAILY' | 'WEEKLY' | 'MONTHLY' | 'QUARTERLY' | 'ANNUAL' | 'PER_EVENT' | 'PER_INCIDENT';

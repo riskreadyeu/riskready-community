@@ -65,7 +65,7 @@ Steps:
     'Plan a new control assessment with scope, team, and timeline',
     {
       scope: z.string().optional().describe('Description of desired assessment scope'),
-      framework: z.string().optional().describe('Target framework (ISO, SOC2, NIS2, DORA)'),
+      framework: z.string().optional().describe('Target framework (ISO, SOC2, NIS2, DORA, SOX)'),
     },
     async ({ scope, framework }) => ({
       messages: [{

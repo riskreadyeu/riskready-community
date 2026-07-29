@@ -10,7 +10,7 @@ export function registerRiskTools(server: McpServer) {
     {
       status: z.enum(['IDENTIFIED', 'ASSESSED', 'TREATING', 'ACCEPTED', 'CLOSED', 'MONITORING']).optional().describe('Filter by risk status'),
       tier: z.enum(['CORE', 'EXTENDED', 'ADVANCED']).optional().describe('Filter by risk tier'),
-      framework: z.enum(['ISO', 'SOC2', 'NIS2', 'DORA']).optional().describe('Filter by control framework'),
+      framework: z.enum(['ISO', 'SOC2', 'NIS2', 'DORA', 'SOX']).optional().describe('Filter by control framework'),
       organisationId: z.string().describe('Organisation UUID (injected by gateway)'),
       skip: z.number().int().min(0).default(0).describe('Pagination offset'),
       take: z.number().int().min(1).max(200).default(50).describe('Page size (max 200)'),

@@ -47,6 +47,7 @@ const frameworkLabels: Record<string, string> = {
   SOC2: "SOC2",
   NIS2: "NIS2",
   DORA: "DORA",
+  SOX: "SOX",
 };
 
 export default function ControlsLibraryPage() {
@@ -243,7 +244,7 @@ export default function ControlsLibraryPage() {
   return (
     <ListPageLayout
       title="Controls Library"
-      description="Multi-framework control management: ISO 27001, SOC2, NIS2, DORA"
+      description="Multi-framework control management: ISO 27001, SOC2, NIS2, DORA, SOX"
       breadcrumbs={[
         { label: "Controls", href: "/controls" },
         { label: "Library" },
@@ -379,6 +380,7 @@ export default function ControlsLibraryPage() {
                 <SelectItem value="SOC2">SOC2</SelectItem>
                 <SelectItem value="NIS2">NIS2</SelectItem>
                 <SelectItem value="DORA">DORA</SelectItem>
+                <SelectItem value="SOX">SOX</SelectItem>
               </SelectContent>
             </Select>
 

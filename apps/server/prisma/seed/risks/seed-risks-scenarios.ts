@@ -43,7 +43,7 @@ function parseRiskLine(line: string): string[] {
   // Find Framework position by looking for ISO/SOC2/NIS2/DORA from the end
   let frameworkIndex = -1;
   for (let i = len - 2; i >= 0; i--) {
-    if (['ISO', 'SOC2', 'NIS2', 'DORA'].includes(parts[i])) {
+    if (['ISO', 'SOC2', 'NIS2', 'DORA', 'SOX'].includes(parts[i])) {
       frameworkIndex = i;
       break;
     }
@@ -106,6 +106,7 @@ function parseFramework(framework: string): ControlFramework {
     'SOC2': 'SOC2',
     'NIS2': 'NIS2',
     'DORA': 'DORA',
+    'SOX': 'SOX',
   };
   return frameworkMap[framework] || 'ISO';
 }

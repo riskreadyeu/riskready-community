@@ -20,7 +20,7 @@ export interface UserBasic {
 }
 
 export type ControlTheme = 'ORGANISATIONAL' | 'PEOPLE' | 'PHYSICAL' | 'TECHNOLOGICAL';
-export type ControlFramework = 'ISO' | 'SOC2' | 'NIS2' | 'DORA';
+export type ControlFramework = 'ISO' | 'SOC2' | 'NIS2' | 'DORA' | 'SOX';
 export type CapabilityType = 'PROCESS' | 'TECHNOLOGY' | 'PEOPLE' | 'PHYSICAL';
 export type ImplementationStatus = 'NOT_STARTED' | 'PARTIAL' | 'IMPLEMENTED';
 export type TestResult = 'PASS' | 'PARTIAL' | 'FAIL' | 'NOT_TESTED' | 'NOT_APPLICABLE';
